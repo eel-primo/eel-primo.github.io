@@ -5,6 +5,6 @@ xmlHttp.send( null );
 
 // Get the element and change the text to the query result
 let lorem = document.getElementById("lorem");
-lorem.innerHTML = xmlHttp.responseText + "  - (c) eel-primo, 2022";
+lorem.innerHTML = xmlHttp.responseText + "  - (c) eel-primo, " + new Date().getFullYear();;
 
 // That's all code!
